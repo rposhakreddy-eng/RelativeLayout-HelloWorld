@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RelativeLayout · Floating Centre background -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="linear" android:angle="315"
+                android:startColor="#FFF7ED" android:centerColor="#FFEDD5" android:endColor="#FED7AA" />
+        </shape>
+    </item>
+    <item android:left="230dp" android:top="-90dp" android:right="-90dp" android:bottom="430dp">
+        <shape android:shape="oval"><solid android:color="#FDBA74" /></shape>
+    </item>
+    <item android:left="-110dp" android:top="470dp" android:right="260dp" android:bottom="-110dp">
+        <shape android:shape="oval"><solid android:color="#FDE68A" /></shape>
+    </item>
+</layer-list>

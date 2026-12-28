@@ -1,0 +1,4 @@
+RelativeLayout — Floating Centre format
+Fully different background (gradient + orbs) and screen format.
+Same icon design/colour, same Star Catcher game, quiz, swipe and greetings.
+Version 4.0 (versionCode 4).

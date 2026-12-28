@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">HelloWorld RelativeLayout</string>
+    <string name="chip_text">CASE STUDY 1 · RELATIVELAYOUT</string>
+    <string name="title_text">Hello World\nVariations</string>
+    <string name="subtitle_text">One greeting, three layout techniques. This app is built with RelativeLayout.</string>
+    <string name="greeting_1">Hello World! 👋</string>
+    <string name="greeting_2">Hey Vishal, welcome! 🎈</string>
+    <string name="greeting_3">Android is awesome! 📱</string>
+    <string name="greeting_4">Three layouts, one app! 🧩</string>
+    <string name="greeting_5">Case Study 1 complete! 🏅</string>
+    <string name="concept_text">Positioning views relative to parent and siblings</string>
+    <string name="point_1">layout_centerInParent centers the card</string>
+    <string name="point_2">layout_below places views under siblings</string>
+    <string name="point_3">layout_alignParentBottom pins the footer</string>
+    <string name="button_text">Change Text ✨</string>
+    <string name="counter_text">Taps: %1$d</string>
+    <string name="footer_text">Module 1 · Case Study 1 · RelativeLayout</string>
+</resources>
